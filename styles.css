@@ -1,0 +1,185 @@
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #F7F0FF;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'><g fill='%238B6914' opacity='0.18'><path d='M20 12l1.2 3.6L25 17l-3.6 1.2L20 22l-1.2-3.8L15 17l3.8-1.4z'/><path d='M58 38l1.5 4.5L64 44l-4.5 1.5L58 50l-1.5-4.5L52 44l4.5-1.5z'/><path d='M38 62l0.9 2.7L42 65.5l-2.7 0.9L38 69l-0.9-2.6L34 65.5l2.7-0.8z'/><path d='M68 14l0.9 2.7L72 17.6l-2.7 0.9L68 21l-0.9-2.5L64 17.6l2.7-0.9z'/><path d='M10 50l0.9 2.7L14 53.5l-2.7 0.9L10 57l-0.9-2.6L6 53.5l2.7-0.8z'/></g></svg>");
+    background-repeat: repeat;
+    color: #1A0A2E;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: Lora, "Times New Roman", Times, serif;
+    line-height: 1.45;
+    min-height: 100vh;
+}
+
+.title-bar {
+    margin: 1.5em 0 0.5em;
+    color: #6B2D9E;
+    font-family: Cinzel, "Times New Roman", Times, serif;
+    font-size: 2rem;
+    letter-spacing: 0.06em;
+    text-align: center;
+}
+
+.top-bar, .bottom-nav {
+    width: 90%;
+    max-width: 50em;
+    margin: 0.8em auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.5rem;
+    background-color: #3D2080;
+    padding: 0.6rem 1rem;
+    border-radius: 4px;
+    border: 2px solid #8B6914;
+}
+
+.page-list {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.4rem 0.6rem;
+    flex: 1;
+}
+
+.page-list a {
+    display: block;
+    color: #F7F0FF;
+    text-decoration: none;
+    font-family: Cinzel, "Times New Roman", Times, serif;
+    font-size: 0.85rem;
+    letter-spacing: 0.06em;
+    padding: 0.35em 0.8em;
+    border-radius: 3px;
+    transition: background-color 0.18s;
+}
+
+.page-list a:hover {
+    background-color: #2E1760;
+}
+
+.page-list a.active {
+    background-color: #6B2D9E;
+    color: #F7F0FF;
+}
+
+.arrow-link {
+    color: #F7F0FF;
+    display: flex;
+    align-items: center;
+    padding: 0.3em;
+    border-radius: 3px;
+    transition: background-color 0.18s;
+}
+
+.arrow-link:hover {
+    background-color: #2E1760;
+}
+
+.arrow-link.disabled {
+    visibility: hidden;
+    pointer-events: none;
+}
+
+.main-content {
+    width: 90%;
+    max-width: 46em;
+    margin: 1.5em auto;
+    padding: 1.5em 2em;
+    background-color: #FFFCF0;
+    border: 2px solid #8B6914;
+    border-radius: 4px;
+}
+
+.chapter-header {
+    text-align: center;
+    margin-bottom: 1.8rem;
+    padding-bottom: 0.8rem;
+    border-bottom: 2px solid #8B6914;
+}
+
+.chapter-header h2 {
+    font-family: Cinzel, "Times New Roman", Times, serif;
+    color: #6B2D9E;
+    font-size: 1.7rem;
+    letter-spacing: 0.05em;
+}
+
+.main-content p {
+    font-family: Lora, "Times New Roman", Times, serif;
+    font-size: 1rem;
+    line-height: 1.45;
+    text-align: left;
+    margin-bottom: 1.2em;
+    color: #1A0A2E;
+}
+
+.main-content img.float-right {
+    float: right;
+    margin: 0.2em 0 1em 1.5em;
+    width: 40%;
+    max-width: 240px;
+    border: 3px solid #8B6914;
+    box-shadow: 2px 3px 12px rgba(26, 10, 46, 0.25);
+}
+
+.main-content img.float-left {
+    float: left;
+    margin: 0.2em 1.5em 1em 0;
+    width: 40%;
+    max-width: 240px;
+    border: 3px solid #8B6914;
+    box-shadow: 2px 3px 12px rgba(26, 10, 46, 0.25);
+}
+
+.main-content::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+footer {
+    width: 100%;
+    background-color: #2E1760;
+    color: #EDE0FF;
+    padding: 1.2rem 2rem;
+    margin-top: auto;
+    text-align: center;
+    font-size: 0.8rem;
+    line-height: 1.65;
+}
+
+footer p {
+    margin-bottom: 0.25em;
+}
+
+footer a {
+    color: #C9970A;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: #F7F0FF;
+    text-decoration: underline;
+}
+
+@media (max-width: 560px) {
+    .title-bar { font-size: 1.5rem; }
+    .top-bar, .bottom-nav { width: 95%; }
+    .page-list a { font-size: 0.75rem; padding: 0.3em 0.5em; }
+    .main-content { padding: 1em 1.2em; }
+    .main-content img.float-right,
+    .main-content img.float-left {
+        float: none;
+        display: block;
+        margin: 0 auto 1.2em auto;
+        width: 75%;
+    }
+}

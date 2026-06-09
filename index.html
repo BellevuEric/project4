@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>The Wonderful Wizard of Oz</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=Lora:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+
+    <style>
+        .cover-block {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1.2em;
+            text-align: center;
+            padding: 1em 0;
+        }
+        .cover-block img {
+            width: 220px;
+            border: 4px solid #8B6914;
+            box-shadow: 0 6px 24px rgba(26, 10, 46, 0.35);
+        }
+        .cover-block .byline {
+            font-style: italic;
+            color: #5A5070;
+            font-size: 0.95rem;
+        }
+        .ornament {
+            text-align: center;
+            color: #8B6914;
+            font-size: 1.3rem;
+            letter-spacing: 0.5em;
+            margin: 1em 0;
+        }
+        .intro-blurb {
+            text-align: center !important;
+            font-style: italic;
+            color: #5A5070;
+            max-width: 36em;
+            margin: 0 auto 1.5em !important;
+        }
+    </style>
+</head>
+<body>
+
+<h1 class="title-bar">The Wonderful Wizard of Oz</h1>
+
+<nav class="top-bar" aria-label="Page navigation">
+    <a href="#" class="arrow-link disabled" aria-hidden="true">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.8" data-attribution="cc0-icons" viewBox="0 0 24 24"><path d="m2.5 12 19 10-4.879-10L21.5 2l-19 10Z"/></svg>
+    </a>
+    <ul class="page-list">
+        <li><a href="index.html" class="active">Title</a></li>
+        <li><a href="chapter1.html">Ch I</a></li>
+        <li><a href="chapter2.html">Ch II</a></li>
+        <li><a href="chapter3.html">Ch III</a></li>
+    </ul>
+    <a href="chapter1.html" class="arrow-link" aria-label="Next page">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.8" data-attribution="cc0-icons" viewBox="0 0 24 24"><path d="m21.5 12-19 10 4.879-10L2.5 2l19 10Z"/></svg>
+    </a>
+</nav>
+
+<main class="main-content">
+    <section class="cover-block">
+        <img alt="Original 1900 cover of The Wonderful Wizard of Oz showing illustrated lettering, the Tin Man and the Scarecrow" src="images/cover1.jpg">
+        <div>
+            <h2 style="font-family:Cinzel,serif;color:#6B2D9E;font-size:1.6rem;">A Magical Tale</h2>
+            <p class="byline">By L. Frank Baum &nbsp;&bull;&nbsp; Illustrated by W.&thinsp;W. Denslow &nbsp;&bull;&nbsp; 1900</p>
+        </div>
+    </section>
+
+    <div class="ornament" aria-hidden="true">&#10022; &nbsp; &#10022; &nbsp; &#10022;</div>
+
+    <p class="intro-blurb">A little girl from the gray Kansas prairies is swept away by a great cyclone and set down in a land full of wonder &mdash; and must find her way back home again.</p>
+</main>
+
+<nav class="bottom-nav" aria-label="Page navigation">
+    <a href="#" class="arrow-link disabled" aria-hidden="true">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.8" viewBox="0 0 24 24"><path d="m2.5 12 19 10-4.879-10L21.5 2l-19 10Z"/></svg>
+    </a>
+    <ul class="page-list">
+        <li><a href="index.html" class="active">Title</a></li>
+        <li><a href="chapter1.html">Ch I</a></li>
+        <li><a href="chapter2.html">Ch II</a></li>
+        <li><a href="chapter3.html">Ch III</a></li>
+    </ul>
+    <a href="chapter1.html" class="arrow-link" aria-label="Next page">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.8" viewBox="0 0 24 24"><path d="m21.5 12-19 10 4.879-10L2.5 2l19 10Z"/></svg>
+    </a>
+</nav>
+
+<footer>
+    <p>&copy; 2026 Eric L.</p>
+    <p>Images by W.&thinsp;W. Denslow (1900) &mdash; Public Domain, via Wikimedia Commons</p>
+    <p>Fonts: <a href="https://fonts.google.com/specimen/Cinzel" target="_blank">Cinzel</a> &amp; <a href="https://fonts.google.com/specimen/Lora" target="_blank">Lora</a> &mdash; Google Fonts</p>
+    <p>Icons: <a href="https://cc0-icons.jonh.eu/west" target="_blank">jonh.eu CC0 Western Icons</a> &mdash; Public Domain (CC0)</p>
+</footer>
+
+</body>
+</html>
